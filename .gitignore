@@ -1,0 +1,9 @@
+search
+*.o
+index.dat
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+core
